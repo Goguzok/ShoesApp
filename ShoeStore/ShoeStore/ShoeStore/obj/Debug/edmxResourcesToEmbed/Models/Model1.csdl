@@ -1,0 +1,324 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="ShoeStoreModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Category">
+    <Key>
+      <PropertyRef Name="ID_Category" />
+    </Key>
+    <Property Name="Category_Name" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="ID_Category" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Tovars" Relationship="Self.FK_Tovar__Category_" FromRole="Category" ToRole="Tovar" />
+  </EntityType>
+  <EntityType Name="Postavchik">
+    <Key>
+      <PropertyRef Name="ID_Postavchik" />
+    </Key>
+    <Property Name="Postavchik_Name" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="ID_Postavchik" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Tovars" Relationship="Self.FK_Tovar__Postavchik_" FromRole="Postavchik" ToRole="Tovar" />
+  </EntityType>
+  <EntityType Name="Proizvoditel">
+    <Key>
+      <PropertyRef Name="ID_Proizvoditel" />
+    </Key>
+    <Property Name="Proizvoditel_Name" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="ID_Proizvoditel" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Tovars" Relationship="Self.FK_Tovar__Proizvoditel_" FromRole="Proizvoditel" ToRole="Tovar" />
+  </EntityType>
+  <EntityType Name="Pvz">
+    <Key>
+      <PropertyRef Name="ID_Pvz" />
+    </Key>
+    <Property Name="Index_Pvz" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Gorod" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Ulitsa" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Dom" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ID_Pvz" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Zakazs" Relationship="Self.FK_Zakaz__Pvz_" FromRole="Pvz" ToRole="Zakaz" />
+  </EntityType>
+  <EntityType Name="Role">
+    <Key>
+      <PropertyRef Name="ID_Role" />
+    </Key>
+    <Property Name="Role_Name" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="ID_Role" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Users" Relationship="Self.FK_User__Role_" FromRole="Role" ToRole="User" />
+  </EntityType>
+  <EntityType Name="Sostav_zakaza">
+    <Key>
+      <PropertyRef Name="ID_Sostav_zakaza" />
+    </Key>
+    <Property Name="ID_Zakaz" Type="Int32" Nullable="false" />
+    <Property Name="Kol_vo" Type="Int32" Nullable="false" />
+    <Property Name="ID_Tovar" Type="Int32" Nullable="false" />
+    <Property Name="ID_Sostav_zakaza" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Tovar" Relationship="Self.FK__Sostav_zakaza___Tovar_" FromRole="Sostav_zakaza" ToRole="Tovar" />
+    <NavigationProperty Name="Zakaz" Relationship="Self.FK__Sostav_zakaza___Zakaz_" FromRole="Sostav_zakaza" ToRole="Zakaz" />
+  </EntityType>
+  <EntityType Name="Status">
+    <Key>
+      <PropertyRef Name="ID_Status" />
+    </Key>
+    <Property Name="Status_Name" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="ID_Status" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Zakazs" Relationship="Self.FK_Zakaz__Status_" FromRole="Status" ToRole="Zakaz" />
+  </EntityType>
+  <EntityType Name="sysdiagram">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="Tovar">
+    <Key>
+      <PropertyRef Name="ID_Tovar" />
+    </Key>
+    <Property Name="Artikul" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Tovar_name" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Ed_izmerenya" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Price" Type="Double" />
+    <Property Name="ID_Postavchik" Type="Int32" />
+    <Property Name="ID_Proizvoditel" Type="Int32" />
+    <Property Name="ID_Category" Type="Int32" />
+    <Property Name="Skidka" Type="Double" />
+    <Property Name="Kolichestvo_na_sklade" Type="Int32" />
+    <Property Name="Opisanie_tovara" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Photo" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="ID_Tovar" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Category" Relationship="Self.FK_Tovar__Category_" FromRole="Tovar" ToRole="Category" />
+    <NavigationProperty Name="Postavchik" Relationship="Self.FK_Tovar__Postavchik_" FromRole="Tovar" ToRole="Postavchik" />
+    <NavigationProperty Name="Proizvoditel" Relationship="Self.FK_Tovar__Proizvoditel_" FromRole="Tovar" ToRole="Proizvoditel" />
+    <NavigationProperty Name="Sostav_zakaza" Relationship="Self.FK__Sostav_zakaza___Tovar_" FromRole="Tovar" ToRole="Sostav_zakaza" />
+  </EntityType>
+  <EntityType Name="User">
+    <Key>
+      <PropertyRef Name="ID_User" />
+    </Key>
+    <Property Name="Last_Name" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="First_name" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Otchestvo" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="ID_Role" Type="Int32" Nullable="false" />
+    <Property Name="Login" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Password" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="ID_User" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Role" Relationship="Self.FK_User__Role_" FromRole="User" ToRole="Role" />
+    <NavigationProperty Name="Zakazs" Relationship="Self.FK_Zakaz__User_" FromRole="User" ToRole="Zakaz" />
+  </EntityType>
+  <EntityType Name="Zakaz">
+    <Key>
+      <PropertyRef Name="ID_Zakaz" />
+    </Key>
+    <Property Name="ID_Zakaz" Type="Int32" Nullable="false" />
+    <Property Name="Zakaz_date" Type="DateTime" Precision="0" />
+    <Property Name="Dostavka_date" Type="DateTime" Precision="0" />
+    <Property Name="ID_Pvz" Type="Int32" />
+    <Property Name="ID_User" Type="Int32" />
+    <Property Name="Code" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="ID_Status" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Pvz" Relationship="Self.FK_Zakaz__Pvz_" FromRole="Zakaz" ToRole="Pvz" />
+    <NavigationProperty Name="Sostav_zakaza" Relationship="Self.FK__Sostav_zakaza___Zakaz_" FromRole="Zakaz" ToRole="Sostav_zakaza" />
+    <NavigationProperty Name="Status" Relationship="Self.FK_Zakaz__Status_" FromRole="Zakaz" ToRole="Status" />
+    <NavigationProperty Name="User" Relationship="Self.FK_Zakaz__User_" FromRole="Zakaz" ToRole="User" />
+  </EntityType>
+  <Association Name="FK_Tovar__Category_">
+    <End Role="Category" Type="Self.Category" Multiplicity="0..1" />
+    <End Role="Tovar" Type="Self.Tovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Category">
+        <PropertyRef Name="ID_Category" />
+      </Principal>
+      <Dependent Role="Tovar">
+        <PropertyRef Name="ID_Category" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Tovar__Postavchik_">
+    <End Role="Postavchik" Type="Self.Postavchik" Multiplicity="0..1" />
+    <End Role="Tovar" Type="Self.Tovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Postavchik">
+        <PropertyRef Name="ID_Postavchik" />
+      </Principal>
+      <Dependent Role="Tovar">
+        <PropertyRef Name="ID_Postavchik" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Tovar__Proizvoditel_">
+    <End Role="Proizvoditel" Type="Self.Proizvoditel" Multiplicity="0..1" />
+    <End Role="Tovar" Type="Self.Tovar" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Proizvoditel">
+        <PropertyRef Name="ID_Proizvoditel" />
+      </Principal>
+      <Dependent Role="Tovar">
+        <PropertyRef Name="ID_Proizvoditel" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Zakaz__Pvz_">
+    <End Role="Pvz" Type="Self.Pvz" Multiplicity="0..1" />
+    <End Role="Zakaz" Type="Self.Zakaz" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Pvz">
+        <PropertyRef Name="ID_Pvz" />
+      </Principal>
+      <Dependent Role="Zakaz">
+        <PropertyRef Name="ID_Pvz" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_User__Role_">
+    <End Role="Role" Type="Self.Role" Multiplicity="1" />
+    <End Role="User" Type="Self.User" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Role">
+        <PropertyRef Name="ID_Role" />
+      </Principal>
+      <Dependent Role="User">
+        <PropertyRef Name="ID_Role" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Sostav_zakaza___Tovar_">
+    <End Role="Tovar" Type="Self.Tovar" Multiplicity="1" />
+    <End Role="Sostav_zakaza" Type="Self.Sostav_zakaza" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Tovar">
+        <PropertyRef Name="ID_Tovar" />
+      </Principal>
+      <Dependent Role="Sostav_zakaza">
+        <PropertyRef Name="ID_Tovar" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Sostav_zakaza___Zakaz_">
+    <End Role="Zakaz" Type="Self.Zakaz" Multiplicity="1" />
+    <End Role="Sostav_zakaza" Type="Self.Sostav_zakaza" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Zakaz">
+        <PropertyRef Name="ID_Zakaz" />
+      </Principal>
+      <Dependent Role="Sostav_zakaza">
+        <PropertyRef Name="ID_Zakaz" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Zakaz__Status_">
+    <End Role="Status" Type="Self.Status" Multiplicity="1" />
+    <End Role="Zakaz" Type="Self.Zakaz" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Status">
+        <PropertyRef Name="ID_Status" />
+      </Principal>
+      <Dependent Role="Zakaz">
+        <PropertyRef Name="ID_Status" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Zakaz__User_">
+    <End Role="User" Type="Self.User" Multiplicity="0..1" />
+    <End Role="Zakaz" Type="Self.Zakaz" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="User">
+        <PropertyRef Name="ID_User" />
+      </Principal>
+      <Dependent Role="Zakaz">
+        <PropertyRef Name="ID_User" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="ShoeStoreEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Categories" EntityType="Self.Category" />
+    <EntitySet Name="Postavchiks" EntityType="Self.Postavchik" />
+    <EntitySet Name="Proizvoditels" EntityType="Self.Proizvoditel" />
+    <EntitySet Name="Pvzs" EntityType="Self.Pvz" />
+    <EntitySet Name="Roles" EntityType="Self.Role" />
+    <EntitySet Name="Sostav_zakaza" EntityType="Self.Sostav_zakaza" />
+    <EntitySet Name="Status" EntityType="Self.Status" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagram" />
+    <EntitySet Name="Tovars" EntityType="Self.Tovar" />
+    <EntitySet Name="Users" EntityType="Self.User" />
+    <EntitySet Name="Zakazs" EntityType="Self.Zakaz" />
+    <AssociationSet Name="FK_Tovar__Category_" Association="Self.FK_Tovar__Category_">
+      <End Role="Category" EntitySet="Categories" />
+      <End Role="Tovar" EntitySet="Tovars" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Tovar__Postavchik_" Association="Self.FK_Tovar__Postavchik_">
+      <End Role="Postavchik" EntitySet="Postavchiks" />
+      <End Role="Tovar" EntitySet="Tovars" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Tovar__Proizvoditel_" Association="Self.FK_Tovar__Proizvoditel_">
+      <End Role="Proizvoditel" EntitySet="Proizvoditels" />
+      <End Role="Tovar" EntitySet="Tovars" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Zakaz__Pvz_" Association="Self.FK_Zakaz__Pvz_">
+      <End Role="Pvz" EntitySet="Pvzs" />
+      <End Role="Zakaz" EntitySet="Zakazs" />
+    </AssociationSet>
+    <AssociationSet Name="FK_User__Role_" Association="Self.FK_User__Role_">
+      <End Role="Role" EntitySet="Roles" />
+      <End Role="User" EntitySet="Users" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Sostav_zakaza___Tovar_" Association="Self.FK__Sostav_zakaza___Tovar_">
+      <End Role="Tovar" EntitySet="Tovars" />
+      <End Role="Sostav_zakaza" EntitySet="Sostav_zakaza" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Sostav_zakaza___Zakaz_" Association="Self.FK__Sostav_zakaza___Zakaz_">
+      <End Role="Zakaz" EntitySet="Zakazs" />
+      <End Role="Sostav_zakaza" EntitySet="Sostav_zakaza" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Zakaz__Status_" Association="Self.FK_Zakaz__Status_">
+      <End Role="Status" EntitySet="Status" />
+      <End Role="Zakaz" EntitySet="Zakazs" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Zakaz__User_" Association="Self.FK_Zakaz__User_">
+      <End Role="User" EntitySet="Users" />
+      <End Role="Zakaz" EntitySet="Zakazs" />
+    </AssociationSet>
+    <FunctionImport Name="sp_alterdiagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+      <Parameter Name="version" Mode="In" Type="Int32" />
+      <Parameter Name="definition" Mode="In" Type="Binary" />
+    </FunctionImport>
+    <FunctionImport Name="sp_creatediagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+      <Parameter Name="version" Mode="In" Type="Int32" />
+      <Parameter Name="definition" Mode="In" Type="Binary" />
+    </FunctionImport>
+    <FunctionImport Name="sp_dropdiagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_helpdiagramdefinition" ReturnType="Collection(ShoeStoreModel.sp_helpdiagramdefinition_Result)">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_helpdiagrams" ReturnType="Collection(ShoeStoreModel.sp_helpdiagrams_Result)">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_renamediagram">
+      <Parameter Name="diagramname" Mode="In" Type="String" />
+      <Parameter Name="owner_id" Mode="In" Type="Int32" />
+      <Parameter Name="new_diagramname" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_upgraddiagrams" />
+  </EntityContainer>
+  <ComplexType Name="sp_helpdiagramdefinition_Result">
+    <Property Type="Int32" Name="version" Nullable="true" />
+    <Property Type="Binary" Name="definition" Nullable="true" />
+  </ComplexType>
+  <ComplexType Name="sp_helpdiagrams_Result">
+    <Property Type="String" Name="Database" Nullable="true" MaxLength="128" />
+    <Property Type="String" Name="Name" Nullable="false" MaxLength="128" />
+    <Property Type="Int32" Name="ID" Nullable="false" />
+    <Property Type="String" Name="Owner" Nullable="true" MaxLength="128" />
+    <Property Type="Int32" Name="OwnerID" Nullable="false" />
+  </ComplexType>
+</Schema>

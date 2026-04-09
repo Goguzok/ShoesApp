@@ -1,0 +1,123 @@
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.AssemblyReference.cache
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\MainWindow.baml
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Pages\TovarPage.baml
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Pages\ZakazPage.baml
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Windows\LoginWindow.baml
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Windows\TovarWindow.baml
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Windows\ZakazWindow.baml
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\App.baml
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\MainWindow.g.cs
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Pages\TovarPage.g.cs
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Pages\ZakazPage.g.cs
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Windows\LoginWindow.g.cs
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Windows\TovarWindow.g.cs
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\Windows\ZakazWindow.g.cs
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\App.g.cs
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore_Content.g.cs
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore_MarkupCompile.cache
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore.g.resources
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore.Properties.Resources.resources
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.GenerateResource.cache
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe.config
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\bin\Debug\ShoeStore.pdb
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\bin\Debug\EntityFramework.dll
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\bin\Debug\EntityFramework.xml
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.Up2Date
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore.exe
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore.pdb
+C:\Users\admin\source\repos\ShoeStore\ShoeStore\obj\Debug\ShoeStore.exe.config
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.AssemblyReference.cache
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.exe.config
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\MainWindow.baml
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\TovarPage.baml
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\ZakazPage.baml
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\LoginWindow.baml
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\TovarWindow.baml
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\ZakazWindow.baml
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\App.baml
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\MainWindow.g.cs
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\TovarPage.g.cs
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\ZakazPage.g.cs
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\LoginWindow.g.cs
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\TovarWindow.g.cs
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\ZakazWindow.g.cs
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\App.g.cs
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore_Content.g.cs
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore_MarkupCompile.cache
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.g.resources
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.Properties.Resources.resources
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.GenerateResource.cache
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.CoreCompileInputs.cache
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.exe
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.pdb
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe.config
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ShoeStore.pdb
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\bin\Debug\EntityFramework.dll
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\bin\Debug\EntityFramework.xml
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\sql\Desktop\import\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.Up2Date
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe.config
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ShoeStore.pdb
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\EntityFramework.dll
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\EntityFramework.xml
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.AssemblyReference.cache
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\MainWindow.baml
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\TovarPage.baml
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\ZakazPage.baml
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\LoginWindow.baml
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\TovarWindow.baml
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\ZakazWindow.baml
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\App.baml
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\MainWindow.g.cs
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\TovarPage.g.cs
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\ZakazPage.g.cs
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\LoginWindow.g.cs
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\TovarWindow.g.cs
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\ZakazWindow.g.cs
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\App.g.cs
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore_Content.g.cs
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore_MarkupCompile.cache
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.g.resources
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.Properties.Resources.resources
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.GenerateResource.cache
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.CoreCompileInputs.cache
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.Up2Date
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.exe
+C:\Users\sql\Desktop\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.pdb
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.AssemblyReference.cache
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.exe.config
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\MainWindow.baml
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\TovarPage.baml
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\ZakazPage.baml
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\LoginWindow.baml
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\TovarWindow.baml
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\ZakazWindow.baml
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\App.baml
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\MainWindow.g.cs
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\TovarPage.g.cs
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Pages\ZakazPage.g.cs
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\LoginWindow.g.cs
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\TovarWindow.g.cs
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\Windows\ZakazWindow.g.cs
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\App.g.cs
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore_Content.g.cs
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore_MarkupCompile.cache
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.g.resources
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.Properties.Resources.resources
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.GenerateResource.cache
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.CoreCompileInputs.cache
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.exe
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.pdb
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe.config
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ShoeStore.exe
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ShoeStore.pdb
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\EntityFramework.dll
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\EntityFramework.xml
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\bin\Debug\ru\EntityFramework.resources.dll
+C:\import — копия\ShoeStore\ShoeStore\ShoeStore\obj\Debug\ShoeStore.csproj.Up2Date

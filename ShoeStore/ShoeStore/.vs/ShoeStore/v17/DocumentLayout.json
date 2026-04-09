@@ -1,0 +1,427 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\pages\\zakazpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\pages\\zakazpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\windows\\tovarwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\windows\\tovarwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\models\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\models\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\pages\\tovarpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\pages\\tovarpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|c:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\shoestore\\shoestore\\shoestore\\windows\\zakazwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\windows\\zakazwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\9.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\9.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\7.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\7.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\pages\\tovarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\pages\\tovarpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\8.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\8.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\6.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\6.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\5.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\5.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\4.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\4.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\3.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\3.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\2.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\2.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\10.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\10.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\resources\\1.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\resources\\1.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\windows\\zakazwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\windows\\zakazwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\windows\\tovarwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\windows\\tovarwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\pages\\zakazpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\pages\\zakazpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\shoestore\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9160055E-FE70-4753-80F9-A5BFA773E908}|ShoeStore\\ShoeStore.csproj|solutionrelative:shoestore\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Windows\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "ShoeStore\\Windows\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T02:12:31.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ZakazWindow.xaml.cs",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\ZakazWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Windows\\ZakazWindow.xaml.cs",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\ZakazWindow.xaml.cs",
+              "RelativeToolTip": "ShoeStore\\Windows\\ZakazWindow.xaml.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAcwE8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T02:45:28.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TovarPage.xaml.cs",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Pages\\TovarPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Pages\\TovarPage.xaml.cs",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Pages\\TovarPage.xaml.cs",
+              "RelativeToolTip": "ShoeStore\\Pages\\TovarPage.xaml.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAEwDIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T03:02:26.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "ShoeStore\\Models\\Model1.edmx",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "ShoeStore\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-03-27T10:50:20.536Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Models\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Models\\Model1.Context.cs",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Models\\Model1.Context.cs",
+              "RelativeToolTip": "ShoeStore\\Models\\Model1.Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T10:51:28.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TovarWindow.xaml.cs",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\TovarWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Windows\\TovarWindow.xaml.cs",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\TovarWindow.xaml.cs",
+              "RelativeToolTip": "ShoeStore\\Windows\\TovarWindow.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowEsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T02:43:26.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ZakazPage.xaml.cs",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Pages\\ZakazPage.xaml.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\Pages\\ZakazPage.xaml.cs",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Pages\\ZakazPage.xaml.cs",
+              "RelativeToolTip": "ShoeStore\\Pages\\ZakazPage.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T02:37:11.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ShoeStore\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T02:12:25.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "7.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\7.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\7.jpg",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\7.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\sql\\Desktop\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\7.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:33.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\App.config",
+              "RelativeDocumentMoniker": "ShoeStore\\App.config",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\App.config",
+              "RelativeToolTip": "ShoeStore\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-25T10:37:42.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "9.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\9.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\9.jpg",
+              "ToolTip": "C:\\Users\\sql\\Desktop\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\9.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\sql\\Desktop\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\9.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:35.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TovarPage.xaml",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Pages\\TovarPage.xaml",
+              "RelativeDocumentMoniker": "ShoeStore\\Pages\\TovarPage.xaml",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Pages\\TovarPage.xaml",
+              "RelativeToolTip": "ShoeStore\\Pages\\TovarPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-22T02:01:50.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "6.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\6.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\6.jpg",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\6.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\6.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:32.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "8.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\8.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\8.jpg",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\8.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\8.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:34.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "5.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\5.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\5.jpg",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\5.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\5.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:31.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "4.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\4.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\4.jpg",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\4.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\4.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:30.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "3.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\3.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\3.jpg",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\3.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\3.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:29.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "2.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\2.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\2.jpg",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\2.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\2.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:27.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "10.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\10.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\10.jpg",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\10.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\10.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:25.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "1.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Resources\\1.jpg",
+              "RelativeDocumentMoniker": "ShoeStore\\Resources\\1.jpg",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\1.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "RelativeToolTip": "..\\..\\..\\Users\\admin\\source\\repos\\ShoeStore\\ShoeStore\\Resources\\1.jpg - Bitmap [500x500, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-03-22T03:07:21.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ShoeStore\\App.xaml.cs",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\App.xaml.cs",
+              "RelativeToolTip": "ShoeStore\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T02:12:43.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ZakazWindow.xaml",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\ZakazWindow.xaml",
+              "RelativeDocumentMoniker": "ShoeStore\\Windows\\ZakazWindow.xaml",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\ZakazWindow.xaml",
+              "RelativeToolTip": "ShoeStore\\Windows\\ZakazWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-22T02:05:27.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ZakazPage.xaml",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Pages\\ZakazPage.xaml",
+              "RelativeDocumentMoniker": "ShoeStore\\Pages\\ZakazPage.xaml",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Pages\\ZakazPage.xaml",
+              "RelativeToolTip": "ShoeStore\\Pages\\ZakazPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-22T02:02:03.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TovarWindow.xaml",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\TovarWindow.xaml",
+              "RelativeDocumentMoniker": "ShoeStore\\Windows\\TovarWindow.xaml",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\TovarWindow.xaml",
+              "RelativeToolTip": "ShoeStore\\Windows\\TovarWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-22T02:01:49.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ShoeStore\\MainWindow.xaml",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\MainWindow.xaml",
+              "RelativeToolTip": "ShoeStore\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-22T02:01:36.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "ShoeStore\\Windows\\LoginWindow.xaml",
+              "ToolTip": "C:\\import \u2014 \u043A\u043E\u043F\u0438\u044F\\ShoeStore\\ShoeStore\\ShoeStore\\Windows\\LoginWindow.xaml",
+              "RelativeToolTip": "ShoeStore\\Windows\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-22T02:00:42.799Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
